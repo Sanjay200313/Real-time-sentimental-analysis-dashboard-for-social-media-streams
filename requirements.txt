@@ -1,0 +1,9 @@
+kafka-python==2.0.2
+faker==18.9.0
+fastapi==0.95.2
+uvicorn==0.22.0
+sqlalchemy
+psycopg2-binary
+textblob
+pydantic
+praw
